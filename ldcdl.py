@@ -15,7 +15,7 @@
 
 # Copyright 2016, Jonathan May
 
-"""Get corpus from LDC: A small script by Jonathan May"""
+"""Get corpus from LDC."""
 
 import argparse
 from getpass import getpass
@@ -110,7 +110,7 @@ def main() -> None:
                                      formatter_class=argparse.ArgumentDefaultsHelpFormatter)
     parser.add_argument("--outdir", "-o", type=Path, required=True, help="Output directory.")
     parser.add_argument("--corpus", "-c", required=True, nargs='+',
-                        help="Corpus name(s) (e.g. LDC99T42)")
+                        help="Corpus name(s) (e.g. LDC99T42).")
     parser.add_argument("--login", "-l", required=True, help="LDC username.")
     args = parser.parse_args()
 
