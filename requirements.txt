@@ -1,0 +1,4 @@
+beautifulsoup4==4.9.3
+mechanize==0.4.5
+requests==2.25.1
+tqdm==4.59.0
